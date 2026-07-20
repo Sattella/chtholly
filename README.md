@@ -57,7 +57,6 @@ powershell -ExecutionPolicy Bypass -File .\scripts\uninstall.ps1
 
 ## 已知限制
 
-- 在已验证的 Codex Windows 客户端 `26.715.4045.0` 中，第 9-10 行方向帧响应的是 Codex Computer Use 光标事件，不是普通 Windows 物理鼠标移动。后续客户端版本可能改变这一行为。
 - 每帧播放时长由 Codex 客户端控制，`pet.json` 不能设置逐帧时长。
 - 安装脚本只负责复制宠物文件，不修改 Codex 客户端。
 
